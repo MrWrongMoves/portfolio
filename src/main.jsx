@@ -1,0 +1,7 @@
+import { createRoot } from 'react-dom/client'
+import '@fontsource/space-grotesk/400.css'
+import '@fontsource/space-grotesk/700.css'
+import '@fontsource/noto-sans-egyptian-hieroglyphs'
+import App from './App.jsx'
+import './style.css'
+createRoot(document.getElementById('root')).render(<App />)
