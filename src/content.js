@@ -1,7 +1,7 @@
 // Edit your content here. Empty lists hide their section and nav link.
 export const profile = {
   name: 'Jacob𓃠 | MrWrongMoves', title: 'IT Student | Aspiring Web Developer | Network Engineering & Architecture Enthusiast',
-  tagline: 'Building today. Connecting tomorrow.', github: 'https://github.com/MrWrongMoves', photo: '',
+  tagline: 'Building today. Connecting tomorrow.', github: 'https://github.com/MrWrongMoves', photo: '/me.png',
   intro: 'I am a fourth-year Bachelor of Science in Information Technology student interested in web development, networking, and network engineering and architecture. I enjoy exploring technology, developing practical solutions, and continuously improving my technical skills through hands-on learning and academic projects.',
   about: 'I study Information Technology at Northern Bukidnon State College. I like making things for the web and understanding how networks carry them. I learn best by building, testing and fixing real problems, and I am always curious about new tools.'
 }
